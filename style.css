@@ -161,6 +161,11 @@ section { padding: clamp(3.5rem, 7vw, 5.75rem) 0; border-top: 1px solid var(--li
 .work-card a.more { font-size: .9rem; color: var(--text); margin-top: .35rem; width: fit-content; }
 .tag { display: inline-block; font: 700 .68rem/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
 .tag-own { color: var(--signal); }
+.cta-box { aspect-ratio: 9 / 16; background: var(--bg-3); border: 1px dashed var(--line); border-radius: 2px; display: flex; flex-direction: column; justify-content: flex-end; gap: .9rem; padding: clamp(1.1rem, 2.5vw, 1.75rem); }
+.cta-box .big { font: 800 clamp(1.6rem, 3vw, 2.3rem)/1.05 var(--font); letter-spacing: -.03em; margin: 0; }
+.cta-box .big em { font-style: normal; color: var(--signal); }
+.cta-box p { margin: 0; }
+.cta-box .btn { width: fit-content; }
 .works-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--dim); font-size: .9rem; }
 .works-foot p { margin: 0; max-width: 44rem; }
 @media (max-width: 860px) {
