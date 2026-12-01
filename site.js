@@ -25,8 +25,8 @@
       if (toggle) {
         toggle.hidden = false;
         toggle.addEventListener('click', function () {
-          if (v.paused) { userPaused = false; v.play(); toggle.textContent = t.pause; toggle.setAttribute('aria-pressed', 'false'); }
-          else { userPaused = true; v.pause(); toggle.textContent = t.play; toggle.setAttribute('aria-pressed', 'true'); }
+          if (v.paused) { userPaused = false; v.play(); toggle.textContent = t.pause; }
+          else { userPaused = true; v.pause(); toggle.textContent = t.play; }
         });
       }
       if ('IntersectionObserver' in window) {
